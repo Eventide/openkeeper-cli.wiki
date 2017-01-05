@@ -1,0 +1,22 @@
+** 快速安装
+**** Arch Linux
+#+BEGIN_SRC sh
+$ yaourt -S openkeeper-cli
+#+END_SRC
+**** Ubuntu/Debian
+#+BEGIN_SRC sh
+$ wget -c https://github.com/Eventide/openkeeper-cli/releases/download/v2.0.1/openkeeper-cli_2.0-1_amd64.deb
+$ sudo apt-get install gdebi-core
+$ sudo gdebi openkeeper-cli_2.0-1_amd64.deb
+#+END_SRC
+**** Fedora/CentOS
+#+BEGIN_SRC sh
+$ wget -c https://github.com/Eventide/openkeeper-cli/releases/download/v2.0.1/openkeeper-cli-2.0-1.x86_64.rpm
+$ sudo yum install openkeeper-cli-2.0-1-x86_64.rpm
+#+END_SRC
+**** openSUSE 
+#+BEGIN_SRC sh
+$ sudo zypper addrepo http://download.opensuse.org/repositories/home:stawidy/openSUSE_Leap_42.1/home:stawidy.repo
+$ sudo zypper refresh
+$ sudo zypper install openkeeper-cli
+#+END_SRC
